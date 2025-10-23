@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Slider-Style */
+.protfolio-slider .slick-arrow {
+  fill: black;
+  z-index: 10;
+  width: 30px;
+  height: 30px;
+}
+.protfolio-slider .slick-arrow:hover {
+  fill: white;
+  background: #000;
+  border-radius: 100%;
+}
+
+.protfolio-slider .slick-dots {
+  display: flex !important;
+}
+
+.protfolio-slider .slick-next {
+  top: 104%;
+  left: 95%;
+}
+
+.protfolio-slider .slick-prev {
+  top: 104%;
+  left: 92%;
+}
+
+.review-slider .slick-arrow {
+  fill: black;
+  z-index: 10;
+  width: 30px;
+  height: 30px;
+}
+.review-slider .slick-arrow:hover {
+  fill: white;
+  background: #000;
+  border-radius: 100%;
+}
+
+.review-slider .slick-dots {
+  display: flex !important;
+}
+
+.review-slider .slick-next {
+  top: 85%;
+  left: 94%;
+}
+
+.review-slider .slick-prev {
+  top: 85%;
+  left: 90%;
+}
